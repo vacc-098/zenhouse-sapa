@@ -4,208 +4,287 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
-  <title>The Zen House Sapa — Nghỉ chậm giữa thung lũng Mường Hoa, Tả Van</title>
-  <meta name="description" content="The Zen House Sapa (Summer &amp; Blue) tại Bãi đá cổ, thôn Bản Pho, Tả Van, Lào Cai 310000. Điểm 5.0/5 Google Maps (147), 9.6/10 Booking.com (169), 9.4/10 Agoda (192)." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232B2722' stroke='%23D6B477' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='35' text-anchor='middle' fill='%23F0E8D8'%3EZ%3C/text%3E%3C/svg%3E" />
+  <title>The Zen House Sapa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
   <style>
+    /* 1. KEM ẤM (Mặc định) */
     :root {
-      --deep: #211E1A; --bg: #2B2722; --bg-alt: #332E27; --surface: #3A342C; --surface-hi: #443D33;
-      --ink: #F0E8D8; --ink-soft: #D5CBB7; --muted: #B5AA97;
-      --line: rgba(240, 232, 216, 0.13); --line-strong: rgba(214, 180, 119, 0.36);
-      --brass: #D6B477; --brass-btn: #D2A96B; --brass-deep: #B58B4D;
-      --terra: #C87A52; --terra-text: #E39D74; --terra-soft: rgba(200, 122, 82, 0.16);
-      --sage: #97B096;
-      --radius-lg: 26px; --radius-md: 20px; --radius-sm: 14px;
-      --shadow-sm: 0 12px 28px rgba(14, 12, 10, 0.24);
-      --shadow-md: 0 24px 56px rgba(12, 10, 8, 0.36);
-      --shadow-lg: 0 30px 72px rgba(8, 7, 5, 0.48);
-      --font-serif: 'Playfair Display', Georgia, serif;
-      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      --nav-h: 76px;
-      color-scheme: dark;
+      --bg: #F7F3EB;
+      --bg-alt: #EFE8DC;
+      --surface: #FCF9F4;
+      --deep: #1C2B23;
+      --forest: #2C4337;
+      --ink: #1E2822;
+      --ink-soft: #435148;
+      --muted: #6C786E;
+      --line: rgba(30, 40, 34, 0.11);
+      --line-strong: rgba(44, 67, 55, 0.24);
+      --terracotta: #A85D38;
+      --terracotta-deep: #864626;
+      --hero-em: #F0C49E;
+      --hero-scrim-rgb: 28, 43, 35;
+      --nav-bg-scroll: rgba(247, 243, 235, 0.94);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 10px;
+      --shadow-md: 0 18px 44px rgba(28, 43, 35, 0.08);
+      --shadow-lg: 0 28px 70px rgba(28, 43, 35, 0.12);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      --nav-h: 82px;
+      color-scheme: light;
     }
+
+    /* 2. TRẮNG ĐEN (Tối giản tương phản cao) */
+    body[data-theme="bw"] {
+      --bg: #FFFFFF;
+      --bg-alt: #F3F3F3;
+      --surface: #FAFAFA;
+      --deep: #111111;
+      --forest: #2A2A2A;
+      --ink: #141414;
+      --ink-soft: #454545;
+      --muted: #707070;
+      --line: rgba(0, 0, 0, 0.10);
+      --line-strong: rgba(0, 0, 0, 0.26);
+      --terracotta: #1A1A1A;
+      --terracotta-deep: #000000;
+      --hero-em: #E5E5E5;
+      --hero-scrim-rgb: 12, 12, 12;
+      --nav-bg-scroll: rgba(255, 255, 255, 0.95);
+      --shadow-md: 0 18px 44px rgba(0, 0, 0, 0.07);
+      --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.11);
+    }
+
+    /* 3. SƯƠNG XANH (Núi cao mát dịu) */
+    body[data-theme="mist"] {
+      --bg: #F3F6F9;
+      --bg-alt: #E5ECF2;
+      --surface: #F9FBFD;
+      --deep: #172A3A;
+      --forest: #2A4A63;
+      --ink: #1B2C3B;
+      --ink-soft: #44586A;
+      --muted: #6C7F90;
+      --line: rgba(23, 42, 58, 0.11);
+      --line-strong: rgba(42, 74, 99, 0.25);
+      --terracotta: #3D6B8E;
+      --terracotta-deep: #294E6B;
+      --hero-em: #B9D8F0;
+      --hero-scrim-rgb: 20, 38, 54;
+      --nav-bg-scroll: rgba(243, 246, 249, 0.94);
+      --shadow-md: 0 18px 44px rgba(23, 42, 58, 0.08);
+      --shadow-lg: 0 28px 70px rgba(23, 42, 58, 0.12);
+    }
+
+    /* 4. GỖ NÂU (Mộc mạc ấm áp) */
+    body[data-theme="wood"] {
+      --bg: #F4EDE4;
+      --bg-alt: #E8DCCD;
+      --surface: #FAF5EE;
+      --deep: #2C1E16;
+      --forest: #4A3326;
+      --ink: #2A1E17;
+      --ink-soft: #574337;
+      --muted: #7F6A5D;
+      --line: rgba(44, 30, 22, 0.12);
+      --line-strong: rgba(74, 51, 38, 0.26);
+      --terracotta: #9A5B2F;
+      --terracotta-deep: #78421D;
+      --hero-em: #EBC49D;
+      --hero-scrim-rgb: 38, 25, 18;
+      --nav-bg-scroll: rgba(244, 237, 228, 0.94);
+      --shadow-md: 0 18px 44px rgba(44, 30, 22, 0.09);
+      --shadow-lg: 0 28px 70px rgba(44, 30, 22, 0.13);
+    }
+
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; overflow-x: clip; background: var(--bg); }
     body {
-      margin: 0; font-family: var(--font-sans); color: var(--ink); line-height: 1.66; overflow-x: clip;
-      background:
-        radial-gradient(960px 620px at 10% -6%, rgba(200, 122, 82, 0.13), transparent 62%),
-        radial-gradient(880px 580px at 92% 18%, rgba(151, 176, 150, 0.08), transparent 60%),
-        var(--bg);
+      margin: 0; font-family: var(--font-sans); color: var(--ink); line-height: 1.68; overflow-x: clip;
+      background: var(--bg);
+      transition: background-color 0.28s ease, color 0.28s ease;
     }
     body.no-scroll { overflow: hidden; }
     img { display: block; max-width: 100%; height: auto; }
     a { color: inherit; text-decoration: none; }
-    button, input, select, textarea { font: inherit; color: inherit; color-scheme: dark; }
-    section[id] { scroll-margin-top: calc(var(--nav-h) + 18px); }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    section[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
     .container { width: min(1240px, calc(100% - 36px)); margin: 0 auto; }
-    .tabular { font-variant-numeric: tabular-nums; }
-    .serif { font-family: var(--font-serif); letter-spacing: -0.015em; }
-    .serif em { font-style: italic; color: var(--brass); font-weight: 500; }
+    .display { font-family: var(--font-display); letter-spacing: -0.01em; }
+    .display em { font-style: italic; color: var(--terracotta); font-weight: 500; }
     .section-pad { padding: 80px 0; }
-    .band-alt { background: linear-gradient(180deg, rgba(51, 46, 39, 0.72), rgba(51, 46, 39, 0.94)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .band-alt { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background-color 0.28s ease; }
 
-    /* Color-harmonized film grading & YouTube 4:3 crop */
-    .grade-img { transition: filter 0.4s ease, transform 0.5s ease; }
-    img[src*="i.ytimg.com"] { transform: scale(1.14); }
-    body.grade-film .grade-img { filter: sepia(0.14) saturate(0.84) contrast(1.03) brightness(0.89); }
-    body.grade-film .hero-bg img.grade-img { filter: sepia(0.18) saturate(0.80) contrast(1.05) brightness(0.76); }
-    body.grade-film .bento-item:hover .grade-img,
-    body.grade-film .slider-stage:hover .grade-img,
-    body.grade-film .exp-card:hover .grade-img,
-    body.grade-film .preview-card:hover .grade-img { filter: sepia(0.05) saturate(0.97) contrast(1.05) brightness(0.98); }
-    .tone-frame { position: relative; overflow: hidden; background: var(--deep); }
-    .tone-frame::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(circle at 50% 42%, transparent 44%, rgba(33, 30, 26, 0.48) 100%); box-shadow: inset 0 0 38px rgba(33, 30, 26, 0.45); }
+    .grade-img { transition: filter 0.35s ease, transform 0.55s ease; }
+    body.grade-film .grade-img { filter: sepia(0.08) saturate(0.95) contrast(1.04) brightness(0.98); }
+    body.grade-film .hero-bg img.grade-img { filter: sepia(0.10) saturate(0.90) contrast(1.06) brightness(0.76); }
+    body.grade-film .moments-item:hover .grade-img { filter: sepia(0) saturate(1.06) contrast(1.04) brightness(1.0); transform: scale(1.035); }
 
-    .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(214, 180, 119, 0.11); border: 1px solid var(--line-strong); color: var(--brass); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-    .eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--terra); }
-    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 32px; flex-wrap: wrap; }
-    .section-head h2 { margin: 12px 0 0; font-family: var(--font-serif); font-size: clamp(1.9rem, 3.5vw, 3rem); line-height: 1.12; }
-    .section-head p { margin: 0; max-width: 500px; color: var(--ink-soft); font-size: 0.95rem; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(0, 0, 0, 0.04); border: 1px solid var(--line-strong); color: var(--forest); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--terracotta); }
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 26px; flex-wrap: wrap; }
+    .section-head h2 { margin: 12px 0 0; font-family: var(--font-display); font-size: clamp(2.2rem, 4vw, 3.3rem); font-weight: 600; line-height: 1.06; color: var(--deep); }
 
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 22px; border-radius: 999px; font-size: 0.9rem; font-weight: 700; cursor: pointer; border: 1px solid transparent; transition: transform 0.2s ease; white-space: nowrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 20px; border-radius: 999px; font-size: 0.86rem; font-weight: 600; border: 1px solid transparent; transition: 0.2s ease; white-space: nowrap; }
     .btn:hover { transform: translateY(-2px); }
-    .btn-primary { background: linear-gradient(135deg, var(--brass-btn), var(--brass-deep)); color: #1E1915; }
-    .btn-terra { background: linear-gradient(135deg, #B5643D, #944D2C); color: #FAF5EC; }
-    .btn-outline { background: rgba(58, 52, 44, 0.65); border-color: rgba(240, 232, 216, 0.25); color: var(--ink); }
-    .pill-link { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; background: rgba(58, 52, 44, 0.75); border: 1px solid var(--line); color: var(--ink); }
-    .pill-link:hover { border-color: var(--brass); color: var(--brass); }
+    .btn-primary { background: linear-gradient(135deg, var(--forest), var(--deep)); color: #FCF9F4; }
+    .btn-ember { background: linear-gradient(135deg, var(--terracotta), var(--terracotta-deep)); color: #FCF9F4; }
+    .btn-outline { background: var(--surface); border-color: var(--line-strong); color: var(--deep); }
+    .btn-outline:hover { border-color: var(--terracotta); color: var(--terracotta); }
 
-    .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: var(--nav-h); transition: 0.25s ease; border-bottom: 1px solid transparent; }
-    .navbar.scrolled { background: rgba(38, 34, 29, 0.90); backdrop-filter: blur(16px); border-bottom-color: var(--line); }
-    .nav-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-    .brand strong { font-family: var(--font-serif); font-size: 1.2rem; display: block; }
-    .brand strong em { color: var(--brass); }
-    .brand span { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-    .nav-links { display: flex; gap: 22px; font-size: 0.89rem; color: var(--ink-soft); }
-    .nav-links a:hover { color: var(--brass); }
+    /* NAVBAR */
+    .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: var(--nav-h); transition: 0.25s ease; border-bottom: 1px solid transparent; color: #FCF9F4; }
+    .navbar .brand-text span { color: rgba(252, 249, 244, 0.78); }
+    .navbar .nav-links { display: flex; gap: 22px; font-size: 0.86rem; color: rgba(252, 249, 244, 0.90); }
+    .navbar .nav-links a:hover { color: var(--hero-em); }
+    .navbar .nav-actions .btn-outline { background: rgba(252, 249, 244, 0.14); border-color: rgba(252, 249, 244, 0.36); color: #FCF9F4; backdrop-filter: blur(8px); }
+    .navbar .nav-actions .btn-outline:hover { background: #FCF9F4; color: var(--deep); border-color: #FCF9F4; }
 
-    .hero { position: relative; min-height: 94svh; display: flex; align-items: flex-end; padding: calc(var(--nav-h) + 48px) 0 40px; overflow: hidden; }
+    .navbar.scrolled { background: var(--nav-bg-scroll); backdrop-filter: blur(18px); border-bottom-color: var(--line); color: var(--deep); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06); }
+    .navbar.scrolled .brand-text span { color: var(--muted); }
+    .navbar.scrolled .nav-links { color: var(--ink-soft); }
+    .navbar.scrolled .nav-links a:hover { color: var(--terracotta); }
+    .navbar.scrolled .nav-actions .btn-outline { background: var(--surface); border-color: var(--line-strong); color: var(--deep); }
+    .navbar.scrolled .nav-actions .btn-outline:hover { border-color: var(--terracotta); color: var(--terracotta); }
+
+    .nav-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand-text strong { font-family: var(--font-display); font-size: 1.75rem; font-weight: 600; line-height: 1.02; display: block; }
+    .brand-text strong em { color: var(--hero-em); font-style: italic; font-weight: 500; }
+    .navbar.scrolled .brand-text strong em { color: var(--terracotta); }
+    .brand-text span { font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+
+    /* HERO */
+    .hero { position: relative; min-height: 88svh; display: flex; align-items: flex-end; padding: calc(var(--nav-h) + 56px) 0 46px; overflow: hidden; color: #FCF9F4; }
     .hero-bg { position: absolute; inset: 0; z-index: 0; }
     .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 44%; }
-    .hero-scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(33,30,26,0.72) 0%, rgba(38,34,29,0.28) 40%, rgba(43,39,34,0.88) 82%, rgba(43,39,34,1) 100%); }
+    .hero-scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(var(--hero-scrim-rgb),0.62) 0%, rgba(var(--hero-scrim-rgb),0.18) 40%, rgba(var(--hero-scrim-rgb),0.76) 84%, rgba(var(--hero-scrim-rgb),0.88) 100%); }
     .hero-content { position: relative; z-index: 2; width: 100%; }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(290px, 0.7fr); gap: 30px; align-items: end; margin-bottom: 26px; }
-    .hero h1 { margin: 14px 0; font-family: var(--font-serif); font-size: clamp(2.5rem, 5.2vw, 4.6rem); line-height: 1.06; }
-    .hero-desc { margin: 0 0 22px; max-width: 600px; color: var(--ink-soft); }
-    .rating-card { background: rgba(45, 40, 34, 0.80); backdrop-filter: blur(16px); border: 1px solid var(--line-strong); border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-lg); }
-    .rating-score { font-family: var(--font-serif); font-size: 2.6rem; color: var(--brass); line-height: 1; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(290px, 0.68fr); gap: 32px; align-items: end; }
+    .hero h1 { margin: 0 0 16px; font-family: var(--font-display); font-size: clamp(3.1rem, 6.6vw, 5.6rem); font-weight: 600; line-height: 0.98; color: #FCF9F4; }
+    .hero h1 em { color: var(--hero-em); }
+    .hero-desc { margin: 0 0 24px; max-width: 560px; color: rgba(252, 249, 244, 0.88); font-size: 0.96rem; font-weight: 300; }
+    .hero .btn-outline { background: rgba(252, 249, 244, 0.14); border-color: rgba(252, 249, 244, 0.36); color: #FCF9F4; backdrop-filter: blur(8px); }
+    .hero .btn-outline:hover { background: #FCF9F4; color: var(--deep); border-color: #FCF9F4; }
+
+    .rating-card { background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,0.65); border-radius: var(--radius-lg); padding: 22px; box-shadow: var(--shadow-lg); color: var(--ink); }
+    .rating-score { font-family: var(--font-display); font-size: 3.1rem; font-weight: 600; color: var(--forest); line-height: 1; }
     .rating-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin-top: 14px; }
-    .r-head { display: flex; justify-content: space-between; font-size: 0.78rem; margin-bottom: 4px; }
-    .r-track { height: 5px; border-radius: 999px; background: rgba(240,232,216,0.14); overflow: hidden; }
-    .r-fill { height: 100%; background: linear-gradient(90deg, var(--terra), var(--brass)); }
+    .r-head { display: flex; justify-content: space-between; font-size: 0.76rem; margin-bottom: 4px; color: var(--ink-soft); }
+    .r-track { height: 5px; border-radius: 999px; background: rgba(0,0,0,0.09); overflow: hidden; }
+    .r-fill { height: 100%; background: linear-gradient(90deg, var(--terracotta), var(--forest)); }
 
-    .trust-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 24px 0; }
-    .trust-item { border-left: 1px solid var(--line); padding-left: 14px; }
-    .trust-item:first-child { border-left: none; padding-left: 0; }
-    .trust-item small { display: block; font-size: 0.72rem; text-transform: uppercase; color: var(--brass); font-weight: 700; }
-    .trust-item strong { display: block; font-size: 1.02rem; }
-    .trust-item span { font-size: 0.8rem; color: var(--muted); }
+    /* KHU VỰC 1: 2 CỘT ĐẦY ĐẶN + SLIDER */
+    .space-layout { display: grid; grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.32fr); gap: 32px; align-items: stretch; }
+    .space-story {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 32px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      box-shadow: var(--shadow-md);
+      transition: background-color 0.28s ease;
+    }
+    .space-story h3 { margin: 12px 0 14px; font-family: var(--font-display); font-size: clamp(2rem, 3.2vw, 2.75rem); font-weight: 600; line-height: 1.08; color: var(--deep); }
+    .space-story p { margin: 0; color: var(--ink-soft); font-size: 0.94rem; font-weight: 400; line-height: 1.78; }
+    .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
+    .feature-item { padding: 12px 14px; border-radius: var(--radius-sm); background: var(--bg); border: 1px solid var(--line); font-size: 0.82rem; color: var(--ink-soft); }
+    .feature-item strong { display: block; color: var(--terracotta); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 2px; }
 
-    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; align-items: center; }
-    .tab-btn { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); font-size: 0.85rem; font-weight: 600; cursor: pointer; }
-    .tab-btn.active { background: linear-gradient(135deg, var(--brass-btn), var(--brass-deep)); color: #1E1915; border-color: transparent; }
+    .slider-stage { position: relative; min-height: 460px; height: 100%; max-height: 600px; width: 100%; border-radius: var(--radius-lg); overflow: hidden; background: var(--deep); border: 1px solid var(--line-strong); box-shadow: var(--shadow-lg); display: flex; align-items: center; justify-content: center; }
+    .slider-backdrop { position: absolute; inset: -24px; background-size: cover; background-position: center; filter: blur(26px) brightness(0.65) saturate(0.95); transform: scale(1.08); z-index: 0; transition: background-image 0.35s ease; }
+    .slider-stage img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
+    .slide-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.45); background: rgba(255,255,255,0.88); color: var(--deep); font-size: 1.3rem; display: grid; place-items: center; backdrop-filter: blur(8px); transition: 0.2s ease; }
+    .slide-nav:hover { background: var(--terracotta); color: #FCF9F4; border-color: transparent; }
+    .slide-prev { left: 16px; }
+    .slide-next { right: 16px; }
 
-    .room-list { display: flex; flex-direction: column; gap: 28px; }
-    .room-card { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 26px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-sm); }
-    .room-card.reverse .room-media { order: 2; }
-    .slider-stage { position: relative; aspect-ratio: 16/9.5; border-radius: var(--radius-md); overflow: hidden; cursor: zoom-in; }
-    .slider-stage img { width: 100%; height: 100%; object-fit: cover; }
-    .thumb-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
-    .thumb-btn { border: 2px solid transparent; border-radius: 10px; overflow: hidden; padding: 0; background: var(--deep); aspect-ratio: 16/10; cursor: pointer; opacity: 0.7; }
-    .thumb-btn.active { border-color: var(--brass); opacity: 1; }
+    .thumb-rail { display: flex; gap: 8px; overflow-x: auto; padding: 14px 2px 6px; scrollbar-width: thin; }
+    .thumb-btn { flex: 0 0 88px; aspect-ratio: 4/3; border-radius: 10px; overflow: hidden; border: 2px solid transparent; padding: 0; background: var(--bg-alt); opacity: 0.62; transition: 0.2s ease; }
+    .thumb-btn.active { border-color: var(--terracotta); opacity: 1; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,0.16); }
     .thumb-btn img { width: 100%; height: 100%; object-fit: cover; }
-    .spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
-    .spec-box { padding: 10px 12px; border-radius: var(--radius-sm); background: rgba(43,39,34,0.72); border: 1px solid var(--line); }
-    .spec-box small { display: block; font-size: 0.68rem; text-transform: uppercase; color: var(--muted); }
-    .perk-tag { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 0.74rem; background: var(--surface-hi); border: 1px solid var(--line); margin: 4px 4px 0 0; }
-    .perk-tag.warn { background: var(--terra-soft); color: var(--terra-text); border-color: rgba(200,122,82,0.36); }
 
-    .bento-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: 200px; gap: 12px; }
-    .bento-item { position: relative; border-radius: var(--radius-md); overflow: hidden; border: 1px solid rgba(214,180,119,0.16); cursor: zoom-in; margin: 0; grid-column: span 4; }
-    .bento-item.wide { grid-column: span 6; }
-    .bento-item.hero-span { grid-column: span 6; grid-row: span 2; }
-    .bento-item img { width: 100%; height: 100%; object-fit: cover; }
-    .bento-item figcaption { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 32px 14px 10px; background: linear-gradient(transparent, rgba(24,21,18,0.92)); font-size: 0.82rem; }
-    .bento-item figcaption small { display: block; font-size: 0.68rem; color: var(--brass); text-transform: uppercase; }
+    /* KHU VỰC 2: LƯỚI 3 CỘT ĐỀU TĂM TẮP (15 ẢNH = 5 HÀNG KÍN 100%) */
+    .moments-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .moments-item { margin: 0; aspect-ratio: 4 / 3; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--line); background: var(--bg-alt); position: relative; cursor: zoom-in; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06); }
+    .moments-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    .maps-drop-note { margin-bottom: 18px; padding: 14px 18px; border-radius: var(--radius-sm); background: rgba(151,176,150,0.11); border: 1px solid rgba(151,176,150,0.32); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 0.86rem; }
-    .inquiry-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 24px; align-items: start; }
-    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-sm); }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .field.full { grid-column: 1 / -1; }
-    .field label { display: block; font-size: 0.77rem; font-weight: 700; color: var(--brass); margin-bottom: 5px; }
-    .field input, .field select, .field textarea { width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-hi); }
-    .est-box { margin-top: 14px; padding: 14px 16px; border-radius: var(--radius-sm); background: rgba(43,39,34,0.76); border: 1px solid var(--line-strong); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-    .est-box strong { color: var(--brass); font-size: 1.05rem; }
-    .preview-card { position: relative; aspect-ratio: 16/9; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--line-strong); margin-bottom: 14px; cursor: zoom-in; }
-    .preview-card img { width: 100%; height: 100%; object-fit: cover; }
-    .preview-meta { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 24px 14px 10px; background: linear-gradient(transparent, rgba(24,21,18,0.92)); display: flex; justify-content: space-between; align-items: end; }
-    .badge-chip { padding: 4px 10px; border-radius: 999px; background: rgba(33,30,26,0.82); border: 1px solid var(--line); font-size: 0.74rem; }
-    .msg-box { width: 100%; min-height: 200px; padding: 12px; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--surface-hi); margin-bottom: 10px; }
-    .send-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .contact-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: var(--shadow-md); transition: background-color 0.28s ease; }
+    .contact-list { display: flex; flex-direction: column; gap: 12px; }
+    .contact-row { padding: 14px 16px; border-radius: var(--radius-sm); background: var(--bg); border: 1px solid var(--line); }
+    .contact-row small { display: block; font-size: 0.70rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--terracotta); font-weight: 600; }
+    .contact-row strong { display: block; font-size: 0.96rem; margin-top: 2px; color: var(--deep); }
+    .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
-    .floating-dock { position: fixed; right: 16px; bottom: 18px; z-index: 50; display: flex; gap: 8px; flex-wrap: wrap; }
-    .dock-pill { padding: 8px 14px; border-radius: 999px; background: rgba(38,34,29,0.92); color: var(--brass); border: 1px solid var(--line-strong); font-size: 0.75rem; font-weight: 700; cursor: pointer; }
-    .dock-pill.maps-btn { color: var(--sage); border-color: rgba(151,176,150,0.44); }
+    /* THANH NÚT PHÍA DƯỚI: ĐỔI MÀU + BỘ LỌC ẢNH */
+    .floating-dock { position: fixed; right: 16px; bottom: 18px; z-index: 50; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .dock-pill { padding: 8px 14px; border-radius: 999px; background: var(--surface); color: var(--deep); border: 1px solid var(--line-strong); font-size: 0.76rem; font-weight: 600; box-shadow: 0 10px 28px rgba(0,0,0,0.14); transition: 0.2s ease; display: inline-flex; align-items: center; gap: 6px; }
+    .dock-pill:hover { border-color: var(--terracotta); color: var(--terracotta); transform: translateY(-1px); }
+    .swatch-dot { width: 11px; height: 11px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.22); background: var(--terracotta); display: inline-block; }
 
-    .studio-modal, .lightbox { position: fixed; inset: 0; z-index: 120; background: rgba(18,16,13,0.90); display: none; align-items: center; justify-content: center; padding: 18px; }
-    .studio-modal.open, .lightbox.open { display: flex; }
-    .studio-card { width: min(640px, 100%); max-height: 88vh; overflow-y: auto; background: var(--bg-alt); border: 1px solid var(--line-strong); border-radius: var(--radius-lg); padding: 24px; }
-    .studio-drop { border: 1.5px dashed var(--line-strong); border-radius: var(--radius-md); padding: 22px; text-align: center; background: rgba(43,39,34,0.66); cursor: pointer; margin: 12px 0; }
-    .lb-inner { width: 100%; max-width: 1100px; text-align: center; }
-    .lb-inner img { max-width: 92vw; max-height: 70vh; margin: 0 auto 12px; border-radius: 14px; }
-    .lb-close { width: 38px; height: 38px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink); font-size: 1.2rem; cursor: pointer; }
-    footer { padding: 36px 0 84px; background: var(--deep); border-top: 1px solid var(--line); color: var(--muted); font-size: 0.86rem; }
+    .lightbox { position: fixed; inset: 0; z-index: 120; background: rgba(15, 18, 16, 0.94); display: none; align-items: center; justify-content: center; padding: 18px; }
+    .lightbox.open { display: flex; }
+    .lb-inner { width: 100%; max-width: 1180px; text-align: center; }
+    .lb-inner img { max-width: 92vw; max-height: 80vh; margin: 0 auto; border-radius: 14px; }
+    .lb-controls { display: flex; justify-content: center; gap: 10px; margin-bottom: 12px; }
+    .lb-btn { padding: 8px 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--deep); font-size: 0.85rem; }
+    .lb-btn:hover { background: var(--terracotta); color: #FCF9F4; border-color: transparent; }
 
+    footer { padding: 34px 0 80px; background: var(--deep); color: rgba(252,249,244,0.84); font-size: 0.84rem; transition: background-color 0.28s ease; }
     @media (max-width: 980px) {
       .nav-links { display: none; }
-      .hero-grid, .room-card, .inquiry-grid { grid-template-columns: 1fr; }
-      .room-card.reverse .room-media { order: initial; }
-      .trust-grid { grid-template-columns: 1fr 1fr; }
-      .bento-item, .bento-item.wide, .bento-item.hero-span { grid-column: span 6; grid-row: span 1; }
+      .hero-grid, .contact-grid, .space-layout { grid-template-columns: 1fr; }
+      .slider-stage { min-height: 360px; }
+      .moments-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
-    @media (max-width: 680px) {
-      .trust-grid, .form-grid, .send-grid, .spec-grid { grid-template-columns: 1fr; }
-      .bento-item, .bento-item.wide, .bento-item.hero-span { grid-column: span 12; }
+    @media (max-width: 640px) {
+      .cta-grid, .feature-grid { grid-template-columns: 1fr; }
+      .moments-grid { grid-template-columns: 1fr; }
+      .nav-actions .btn-outline { display: none; }
     }
   </style>
 </head>
-<body class="grade-film">
+<body class="grade-film" data-theme="warm">
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a class="brand" href="#top"><strong>The Zen House <em>Sapa</em></strong><span>Bản Pho · Tả Van · Lào Cai</span></a>
+      <a class="brand" href="#top"><div class="brand-text"><strong>The Zen House <em>Sapa</em></strong><span>Bản Pho · Tả Van</span></div></a>
       <nav class="nav-links">
-        <a href="#rooms">6 hạng phòng</a>
-        <a href="#gallery">Thư viện &amp; Ảnh Maps</a>
-        <a href="#inquiry">Hỏi phòng</a>
+        <a href="#space">Phong cảnh</a>
+        <a href="#moments">Khoảnh khắc đời thường</a>
+        <a href="#location">Liên hệ</a>
       </nav>
-      <a class="btn btn-primary" href="#inquiry">Hỏi phòng ↓</a>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=The+Zen+House+Sapa+Ta+Van" target="_blank" rel="noopener noreferrer">Chỉ đường Maps ↗</a>
+        <a class="btn btn-ember" href="https://zalo.me/0359532494" target="_blank" rel="noopener noreferrer">Zalo</a>
+      </div>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-bg"><img id="heroImg" class="grade-img" referrerpolicy="no-referrer" alt="Thung lũng Mường Hoa và Tả Van" /></div>
+      <div class="hero-bg"><img id="heroImg" class="grade-img" referrerpolicy="no-referrer" alt="The Zen House Sapa" /></div>
       <div class="hero-scrim"></div>
       <div class="container hero-content">
         <div class="hero-grid">
           <div>
-            <span class="eyebrow">Bãi đá cổ · Thôn Bản Pho · Tả Van, Lào Cai 310000</span>
-            <h1 class="serif">Nơi lắng nghe tiếng suối<br />giữa <em>sương chiều &amp; đá cổ</em></h1>
-            <p class="hero-desc">Nền đá khói gỗ tuyết tùng đồng chất cùng bộ lọc màu phim giúp mọi bức ảnh thung lũng Mường Hoa, ruộng bậc thang và phòng nghỉ hòa làm một.</p>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;">
-              <a class="btn btn-primary" href="#rooms">Xem 6 hạng phòng</a>
-              <a class="btn btn-outline" href="#inquiry">Nhắn Zalo / Ước tính giá</a>
+            <h1 class="display">Nếp nhà lặng lẽ<br />giữa <em>mây ngàn &amp; lửa ấm</em></h1>
+            <p class="hero-desc">Bãi đá cổ, thôn Bản Pho, Tả Van, Sa Pa — không gian yên bình giữa thung lũng Mường Hoa.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a class="btn btn-ember" href="#space">Xem phong cảnh</a>
+              <a class="btn btn-outline" href="#moments">Khoảnh khắc đời thường</a>
             </div>
           </div>
           <div class="rating-card">
             <div style="display:flex;justify-content:space-between;align-items:baseline;">
-              <div><div class="rating-score tabular">9.6</div><small style="color:var(--brass);">Booking.com (169)</small></div>
-              <div style="text-align:right;font-size:0.82rem;"><strong>5.0 / 5 · Google Maps</strong><div style="color:var(--muted);">147 Maps · 192 Agoda</div></div>
+              <div><div class="rating-score">9.6</div><small style="color:var(--terracotta);font-weight:600;">Booking.com (169)</small></div>
+              <div style="text-align:right;font-size:0.82rem;"><strong>5.0 / 5 · Google Maps</strong><div style="color:var(--muted);">147 bài viết · 192 Agoda</div></div>
             </div>
             <div class="rating-bars">
               <div><div class="r-head"><span>Chủ nhà</span><strong>9.9</strong></div><div class="r-track"><div class="r-fill" style="width:99%;"></div></div></div>
@@ -218,90 +297,76 @@
       </div>
     </section>
 
-    <section class="container">
-      <div class="trust-grid">
-        <div class="trust-item"><small>Giá tham khảo / đêm</small><strong class="tabular">335.000 đ – 898.000 đ</strong><span>Chốt giá trực tiếp qua Zalo</span></div>
-        <div class="trust-item"><small>Nhận / Trả phòng</small><strong class="tabular">14:00 / 12:00–13:00</strong><span>Đỗ xe miễn phí</span></div>
-        <div class="trust-item"><small>Quy mô</small><strong class="tabular" id="trustPhotoSummary">6 hạng phòng · WC chung</strong><span>Hỗ trợ ghép ảnh phong cảnh Maps</span></div>
-        <div class="trust-item"><small>Hotline / Zalo</small><strong class="tabular">0359 532 494</strong><span>Bản Pho, Tả Van, Lào Cai</span></div>
+    <section class="section-pad band-alt" id="space">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Phong cảnh &amp; Không gian</span><h2>Nếp nhà, phòng nghỉ &amp; <em>mây trời Tả Van</em></h2></div>
+        </div>
+
+        <div class="space-layout">
+          <div class="space-story">
+            <div>
+              <span class="eyebrow">Đêm Tả Van · Thung lũng Mường Hoa</span>
+              <h3>Góc ban công giữa <em>sương mờ &amp; ánh lửa</em></h3>
+              <p>Cheo leo bên sườn núi thung lũng Mường Hoa, ban công gỗ mộc mạc của The Zen House ôm trọn toàn cảnh Tả Van về đêm. Khi sương lạnh buông xuống, hàng trăm ánh đèn bản làng lấp lánh dưới thung sâu, quyện cùng chén trà ấm, tiếng suối reo và bếp lửa bập bùng mỗi đêm đông.</p>
+              <div class="feature-grid">
+                <div class="feature-item"><strong>Tầm nhìn</strong>Ôm trọn thung lũng Mường Hoa</div>
+                <div class="feature-item"><strong>Đêm bản làng</strong>Ánh đèn &amp; bầu trời đầy sao</div>
+                <div class="feature-item"><strong>Mái hiên gỗ</strong>Gió núi lồng lộng, cờ đỏ tung bay</div>
+                <div class="feature-item"><strong>Hơi ấm</strong>Bếp lửa trại &amp; trà nóng đêm lạnh</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <a class="btn btn-primary" href="#moments">Xem khoảnh khắc đời thường</a>
+              <a class="btn btn-outline" href="#location">Liên hệ đặt phòng</a>
+            </div>
+          </div>
+
+          <div class="slider-stage">
+            <div class="slider-backdrop" id="sliderBackdrop"></div>
+            <img id="sliderImg" class="grade-img" referrerpolicy="no-referrer" alt="The Zen House Sapa" />
+            <button type="button" class="slide-nav slide-prev" id="slidePrev" aria-label="Ảnh trước">←</button>
+            <button type="button" class="slide-nav slide-next" id="slideNext" aria-label="Ảnh sau">→</button>
+          </div>
+        </div>
+        <div class="thumb-rail" id="thumbRail"></div>
       </div>
     </section>
 
-    <section class="section-pad band-alt" id="rooms">
+    <section class="section-pad" id="moments">
       <div class="container">
         <div class="section-head">
-          <div><span class="eyebrow">Lưu trú · 6 hạng phòng (WC chung)</span><h2>Chọn góc nghỉ <em>giữa ruộng bậc thang</em></h2></div>
-          <p>Toàn bộ 6 hạng phòng đều dùng WC chung; bấm vào từng ảnh nhỏ bên dưới để đổi góc nhìn hoặc phóng to.</p>
+          <div><span class="eyebrow">Khoảnh khắc đời thường</span><h2>Bữa ăn &amp; <em>những người bạn nhỏ</em></h2></div>
         </div>
-        <div class="filter-tabs">
-          <button type="button" class="tab-btn active" data-filter="all">Tất cả (6)</button>
-          <button type="button" class="tab-btn" data-filter="couple">1–2 khách</button>
-          <button type="button" class="tab-btn" data-filter="fireplace">Có lò sưởi / hiên</button>
-          <button type="button" class="tab-btn" data-filter="group">Gia đình &amp; nhóm</button>
-        </div>
-        <div class="room-list" id="roomList"></div>
+        <div class="moments-grid" id="momentsGrid"></div>
       </div>
     </section>
 
-    <section class="section-pad" id="gallery">
+    <section class="section-pad band-alt" id="location">
       <div class="container">
         <div class="section-head">
-          <div><span class="eyebrow" id="galleryEyebrow">Thư viện ảnh đồng chất</span><h2>Hành trình từ <em>bản Tả Van đến Fansipan</em></h2></div>
-          <p>Tự động áp màu phim đồng chất với nền đá khói; di chuột để soi màu gốc.</p>
+          <div><span class="eyebrow">Địa chỉ &amp; Kênh liên hệ</span><h2>Kết nối trực tiếp với <em>The Zen House Sapa</em></h2></div>
         </div>
-        <div class="maps-drop-note">
-          <div><strong>Ghép ảnh phong cảnh Google Maps (không dính mặt khách):</strong> Thả ảnh vào <code>maps-photos\</code> rồi chạy <code>cap-nhat-anh-maps.ps1</code> hoặc bấm nút bên cạnh để xem thử ngay.</div>
-          <button type="button" class="btn btn-primary" id="openStudioInline" style="min-height:38px;padding:0 16px;font-size:0.82rem;">+ Ghép ảnh Maps ngay</button>
-        </div>
-        <div class="bento-grid" id="bentoGrid"></div>
-      </div>
-    </section>
-
-    <section class="section-pad band-alt" id="inquiry">
-      <div class="container">
-        <div class="section-head">
-          <div><span class="eyebrow">Soạn tin nhắn &amp; Ước tính chi phí</span><h2>Tính sẵn số đêm và <em>gửi Zalo một chạm</em></h2></div>
-          <p>Mọi link đặt phòng bên phải đều đã xác minh trỏ đúng The Zen House Sapa.</p>
-        </div>
-        <div class="inquiry-grid">
-          <form class="panel" id="inquiryForm">
-            <div class="form-grid">
-              <div class="field"><label for="fName">Họ và tên</label><input type="text" id="fName" placeholder="Ví dụ: Minh Anh" /></div>
-              <div class="field"><label for="fPhone">Số điện thoại / Zalo</label><input type="tel" id="fPhone" placeholder="Ví dụ: 09xx xxx xxx" /></div>
-              <div class="field"><label for="fIn">Ngày nhận phòng</label><input type="date" id="fIn" /></div>
-              <div class="field"><label for="fOut">Ngày trả phòng</label><input type="date" id="fOut" /></div>
-              <div class="field">
-                <label for="fGuests">Số khách</label>
-                <select id="fGuests"><option value="1">1 khách</option><option value="2" selected>2 khách</option><option value="3">3 khách</option><option value="4">4 khách</option><option value="5">5 khách</option><option value="6">6+ khách</option></select>
-              </div>
-              <div class="field"><label for="fRoom">Hạng phòng muốn hỏi</label><select id="fRoom"></select></div>
-              <div class="field full"><label for="fNote">Ghi chú thêm</label><textarea id="fNote" placeholder="Hỏi phòng có lò sưởi/ban công, xin ảnh WC chung thực tế..."></textarea></div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-list">
+              <div class="contact-row"><small>Địa chỉ</small><strong>Bãi đá cổ, thôn Bản Pho, Tả Van, Sa Pa, Lào Cai 310000</strong></div>
+              <div class="contact-row"><small>Hotline / Zalo</small><strong><a href="tel:+84359532494">0359 532 494</a></strong></div>
+              <div class="contact-row"><small>Nhận / Trả phòng</small><strong>14:00 / 12:00–13:00 · Đỗ xe miễn phí</strong></div>
             </div>
-            <div class="est-box" id="estBox">
-              <div>
-                <div style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);font-weight:700;">Dự toán tham khảo (VNTravelGuide 12/2026)</div>
-                <div id="estDetail" class="tabular">2 đêm · 1 phòng (chưa gồm ăn uống / tour)</div>
+            <a class="btn btn-outline" style="width:100%;" href="https://www.google.com/maps/search/?api=1&query=The+Zen+House+Sapa+Ta+Van" target="_blank" rel="noopener noreferrer">Chỉ đường Google Maps ↗</a>
+          </div>
+          <div class="contact-card">
+            <div>
+              <h3 class="display" style="margin:0 0 10px;font-size:2.1rem;color:var(--deep);">Đặt phòng <em>trực tiếp</em></h3>
+              <div class="cta-grid">
+                <a class="btn btn-ember" href="https://zalo.me/0359532494" target="_blank" rel="noopener noreferrer">Nhắn Zalo</a>
+                <a class="btn btn-primary" href="tel:+84359532494">Gọi 0359 532 494</a>
+                <a class="btn btn-outline" href="https://www.booking.com/hotel/vn/the-zen-house-sapa.vi.html" target="_blank" rel="noopener noreferrer">Booking.com</a>
+                <a class="btn btn-outline" href="https://www.agoda.com/the-zen-house-sapa/hotel/sapa-vn.html" target="_blank" rel="noopener noreferrer">Agoda</a>
+                <button type="button" class="btn btn-outline" id="fbPendingBtn">Facebook</button>
+                <a class="btn btn-outline" href="https://www.tiktok.com/search?q=The%20Zen%20House%20Sapa" target="_blank" rel="noopener noreferrer">TikTok</a>
               </div>
-              <strong id="estRange" class="tabular">669.656 đ – 1.795.500 đ</strong>
-            </div>
-          </form>
-
-          <div class="panel">
-            <div class="preview-card tone-frame" id="previewCard" role="button" tabindex="0">
-              <img id="previewImg" class="grade-img" referrerpolicy="no-referrer" alt="Ảnh xem trước hạng phòng" />
-              <div class="preview-meta">
-                <div><strong id="previewName">Phòng Giường Cỡ King View Núi</strong><span id="previewPrice" style="font-size:0.82rem;color:var(--brass);">Liên hệ chốt giá</span></div>
-                <span class="badge-chip">Bấm phóng to</span>
-              </div>
-            </div>
-            <textarea class="msg-box" id="msgOutput" readonly aria-label="Nội dung tin nhắn hỏi phòng"></textarea>
-            <div id="copyFeedback" style="min-height:20px;font-size:0.82rem;color:var(--sage);margin-bottom:8px;"></div>
-            <button type="button" class="btn btn-primary" style="width:100%;" id="copyMsgBtn">Sao chép tin nhắn hỏi phòng</button>
-            <div class="send-grid">
-              <a class="btn btn-terra" href="https://zalo.me/0359532494" target="_blank" rel="noopener noreferrer">Mở Zalo gửi ngay</a>
-              <a class="btn btn-outline" href="tel:+84359532494">Gọi 0359 532 494</a>
-              <a class="btn btn-outline" href="https://www.booking.com/hotel/vn/the-zen-house-sapa.vi.html" target="_blank" rel="noopener noreferrer">Booking.com</a>
-              <a class="btn btn-outline" href="https://www.agoda.com/the-zen-house-sapa/hotel/sapa-vn.html" target="_blank" rel="noopener noreferrer">Agoda</a>
             </div>
           </div>
         </div>
@@ -310,185 +375,190 @@
   </main>
 
   <footer>
-    <div class="container">
-      <strong>The Zen House Sapa</strong> · Bãi đá cổ, thôn Bản Pho, Tả Van, Lào Cai 310000 · Zalo/Hotline: 0359 532 494
-    </div>
+    <div class="container"><strong>The Zen House Sapa</strong> · Bản Pho, Tả Van, Sa Pa, Lào Cai 310000 · Hotline: 0359 532 494</div>
   </footer>
 
   <div class="floating-dock">
-    <button type="button" class="dock-pill maps-btn" id="openStudioBtn">+ Ảnh Maps</button>
-    <button type="button" class="dock-pill" id="gradeToggle">✦ Phim: ĐỒNG CHẤT</button>
-  </div>
-
-  <div class="studio-modal" id="studioModal" role="dialog" aria-modal="true">
-    <div class="studio-card">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-        <h3 class="serif" style="margin:0;">Ghép ảnh phong cảnh <em>không dính mặt khách</em></h3>
-        <button type="button" class="lb-close" id="studioClose">×</button>
-      </div>
-      <label style="display:flex;gap:8px;font-size:0.84rem;color:var(--brass);margin-bottom:10px;cursor:pointer;">
-        <input type="checkbox" id="noFaceConfirm" style="accent-color:var(--brass);" />
-        <span>Tôi xác nhận ảnh chỉ là phong cảnh/kiến trúc, <strong>không có mặt khách hàng</strong>.</span>
-      </label>
-      <div class="studio-drop" id="studioDropZone">Kéo thả ảnh (.jpg, .png, .webp) vào đây hoặc bấm để chọn</div>
-      <input type="file" id="studioFileInput" accept="image/*" multiple style="display:none;" />
-      <div id="studioStatus" style="font-size:0.83rem;color:var(--sage);"></div>
-    </div>
+    <button type="button" class="dock-pill" id="themeToggle"><span class="swatch-dot"></span><span id="themeLabel">Màu: Kem ấm</span></button>
+    <button type="button" class="dock-pill" id="gradeToggle">✦ Phim: DỊU ẤM</button>
   </div>
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <div class="lb-inner">
-      <div style="display:flex;justify-content:flex-end;margin-bottom:8px;"><button type="button" class="lb-close" id="lbClose">×</button></div>
-      <img id="lbImg" class="grade-img" referrerpolicy="no-referrer" alt="Ảnh phóng to" />
-      <div id="lbCap" style="color:var(--ink-soft);font-size:0.9rem;"></div>
+      <div class="lb-controls">
+        <button type="button" class="lb-btn" id="lbPrev">←</button>
+        <button type="button" class="lb-btn" id="lbNext">→</button>
+        <button type="button" class="lb-btn" id="lbClose">× Đóng</button>
+      </div>
+      <img id="lbImg" class="grade-img" referrerpolicy="no-referrer" alt="The Zen House Sapa" />
     </div>
   </div>
 
   <script>
     (function () {
       "use strict";
-      const MAPS_LOCAL_PHOTOS = [/*__MAPS_LOCAL_PHOTOS__*/];
-      const PHOTO = {
-        tavanHero: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ta_Van_Muong_Ha_vallei_(70294).jpg?width=1400", cap: "Thung lũng Mường Hoa – Tả Van", label: "Mường Hoa · Tả Van", group: "valley" },
-        tavanHigh: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ta_Van_Muong_Ha_vallei_(12011).jpg?width=1400", cap: "Toàn cảnh bản Tả Van từ cầu Lao Chải", label: "Toàn cảnh Tả Van", group: "valley" },
-        tavanBridge: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ta_Van_Muong_Ha_vallei_bridge.jpg?width=1400", cap: "Cầu treo qua suối Tả Van", label: "Cầu suối Tả Van", group: "valley" },
-        tavanTrail: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ta_Van_Muong_Ha_vallei_(77863).jpg?width=1400", cap: "Cung đường trekking Lao Chải – Tả Van", label: "Đường bản Tả Van", group: "valley" },
-        riceGreen: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Terraced_fields_Sa_Pa_Vietnam.JPG?width=1400", cap: "Ruộng bậc thang Sa Pa", label: "Ruộng bậc thang", group: "valley" },
-        riceLayers: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Rice_terraces_in_Sapa,_Vietnam.jpg?width=1400", cap: "Từng lớp ruộng bậc thang ôm sườn núi", label: "Sườn ruộng lúa", group: "valley" },
-        sapaVillage: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/SAPA_VILLAGE_NORTH_VIETNAM_FEB_2012_(6943310621).jpg?width=1400", cap: "Nếp nhà bản làng vùng cao Sa Pa", label: "Bản làng Sa Pa", group: "valley" },
-        sapaBridge: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Village_vietnam_sapa_bridge.jpg?width=1400", cap: "Cầu gỗ & dòng suối qua bản Sa Pa", label: "Suối & cầu bản", group: "valley" },
-        ancientRock: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/An_ancient_engraved_rock_of_Sapa.JPG?width=1400", cap: "Bãi Đá Cổ Sa Pa (hiển thị đóng cửa vĩnh viễn trên Maps)", label: "Bãi Đá Cổ Sa Pa", group: "landmarks" },
-        stoneChurch: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Stone_church_in_Sapa.jpg?width=1400", cap: "Nhà Thờ Đá Sapa (~6,89 km)", label: "Nhà Thờ Đá", group: "landmarks" },
-        hamRongView: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Sapa_vu_du_mont_Ham_Rong.jpg?width=1400", cap: "Sa Pa nhìn từ núi Hàm Rồng (~6,35 km)", label: "Núi Hàm Rồng", group: "landmarks" },
-        fansipanTop: { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Fansipan_Summit_3143m_aerial_view_Sa_Pa_Lao_Cai_Vietnam.jpg?width=1400", cap: "Đỉnh Phan Xi Păng (3.143 m)", label: "Đỉnh Phan Xi Păng", group: "landmarks" },
-        ytSpace: { src: "https://i.ytimg.com/vi/1XNJrjJopj4/hqdefault.jpg", cap: "Video review The Zen House Sapa #1", label: "Video YT #1", group: "video" },
-        ytExplorer: { src: "https://i.ytimg.com/vi/cx1eF2H1gE0/hqdefault.jpg", cap: "Video review The Zen House Sapa #2", label: "Video YT #2", group: "video" },
-        ytReviews: { src: "https://i.ytimg.com/vi/-pQgg6DAquU/hqdefault.jpg", cap: "Video review The Zen House Sapa #3", label: "Video YT #3", group: "video" },
-        ytVibes: { src: "https://i.ytimg.com/vi/cp1Bt_5WNvI/hqdefault.jpg", cap: "Video review The Zen House Sapa #4", label: "Video YT #4", group: "video" },
-        ytSelect: { src: "https://i.ytimg.com/vi/jQ-uaSBfpA0/hqdefault.jpg", cap: "Video review The Zen House Sapa #5", label: "Video YT #5", group: "video" },
-        ytChannel: { src: "https://i.ytimg.com/vi/6Q0WP9C0B74/hqdefault.jpg", cap: "Video review The Zen House Sapa #6", label: "Video YT #6", group: "video" }
-      };
-      const dynamicMapsPhotos = MAPS_LOCAL_PHOTOS.slice();
-      const ROOM_CARDS = [
-        { id: "std-double", code: "ZH-01", name: "Phòng Tiêu Chuẩn Giường Đôi", desc: "Gọn gàng, ấm áp cho 1–2 khách, hướng núi và vườn.", area: "10 m²", bed: "1 giường đôi lớn", max: 2, bath: "WC chung", price: "Từ ~335.000 đ/đêm", cats: ["couple"], photos: [PHOTO.ytSpace, PHOTO.tavanHero, PHOTO.riceGreen, PHOTO.sapaBridge] },
-        { id: "double-fireplace", code: "ZH-02", name: "Phòng Đôi View Núi Có Lò Sưởi", desc: "Có lò sưởi ấm áp, hiên ngoài trời và tầm nhìn ra núi.", area: "9–10 m²", bed: "1 giường King", max: 2, bath: "WC chung", price: "Liên hệ chốt giá", cats: ["couple", "fireplace"], photos: [PHOTO.ytSelect, PHOTO.riceLayers, PHOTO.tavanTrail, PHOTO.stoneChurch] },
-        { id: "king-mountain", code: "ZH-03", name: "Phòng Giường Cỡ King Nhìn Ra Núi", desc: "Hạng bán chạy nhất, một số căn có ban công hoặc lò sưởi.", area: "10–12 m²", bed: "1 giường King", max: 3, bath: "WC chung", price: "390.000 đ – 650.000 đ/đêm", cats: ["couple", "fireplace"], photos: [PHOTO.ytReviews, PHOTO.tavanHigh, PHOTO.riceGreen, PHOTO.tavanHero] },
-        { id: "king-garden", code: "ZH-04", name: "Phòng Giường Cỡ King Nhìn Ra Vườn", desc: "Hướng sân vườn xanh và nghe tiếng suối róc rách.", area: "12 m²", bed: "1 giường đôi lớn", max: 3, bath: "WC chung", price: "Liên hệ chốt giá", cats: ["couple"], photos: [PHOTO.ytExplorer, PHOTO.sapaVillage, PHOTO.tavanBridge, PHOTO.riceLayers] },
-        { id: "twin-mountain", code: "ZH-05", name: "Phòng 2 Giường Đôi Nhìn Ra Núi", desc: "Trang bị 2 giường lớn phù hợp nhóm bạn 3–4 người.", area: "10 m²+", bed: "2 giường Queen", max: 4, bath: "WC chung", price: "Liên hệ chốt giá", cats: ["group"], photos: [PHOTO.ytVibes, PHOTO.riceGreen, PHOTO.tavanHero, PHOTO.hamRongView] },
-        { id: "family-mountain", code: "ZH-06", name: "Phòng Gia Đình Nhìn Ra Núi", desc: "Rộng nhất cho gia đình hoặc nhóm 4–5 người.", area: "13 m²", bed: "2 giường Queen", max: 5, bath: "WC chung", price: "Tối đa ~898.000 đ/đêm", cats: ["group"], photos: [PHOTO.ytChannel, PHOTO.tavanHigh, PHOTO.ytSelect, PHOTO.fansipanTop] }
+      const FALLBACK_IMG = "https://commons.wikimedia.org/wiki/Special:FilePath/Ta_Van_Muong_Ha_vallei_(70294).jpg?width=1400";
+
+      const ALL_PHOTOS = [
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5fFzGrxW0JOU--AxDbWysERQbTeNK4N1xOV1ZyBHNii9ZgZ76sKfD8XnO-CJRfiChz8ea1v30jEa_henx4oUnmjqCo68w3I2JHmV9S9I8uswsqR1DxeAPQkU7fJsTdcbA-Ks2z=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7llYUYh-9bYpzpK4DIWwhpSefLMLBIa_oB4efVLJ9QM52cBz4506-Y6-3C99DF9U1MhEZHff6CqceuFj-JYagNw9ZcQ1dhkvHhvXNdrq6qxv_GDkGB5b_Dx6p5DA6gpuGZtRgS=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6K7bp2T7vCpV9QUmvirG5qUiLPLIofajHdvxaS1bkQCEN2cpFABxkvhRDvC3MXMLDAujnGXR-TfkqPXSQE2Zr5zlYickF0Gqo_7f0iI1T6UuQOszkbGMv5IYXZbZT9Yj4U5XbJ=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5yMGgK0vI64wVMlJ29-hhu5g1ZZO4wZMKJK63mQGEiGW5TXcS0COgEubnb2zM1y9Gke26T_-AHVZzTk3Imtdk3RU2KB6bVbEOj9X0WXJ1DRdER-kd7oWSbFWnWNMYL10aQX-rtAIrm0cy8=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6pwAQBl_tDMeyHJTR5LgVM84JNbAoYxx3IhJUU3En3M4SCXN3ViqEgrQG7zkrYoSEot71DWC5_qzHl017LurFApKT0m7pssQdyxmeWGb4_qhqOYxv_nv3iiF_RCCiv10kCWmEt=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7WnoZCDpBe7FPMFHodSPoBsGHgMUoIm4X2aHzrvghLkz7wR8OZqqDGWtZT4tEcHdK-fFOc0fmnHZ5X8Bx468KIWj8v0oRyhz0Wv9t_dubH_-BeKSpQt-q622bicI9xqvOC7kAtvtjxP6xi=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7-iA2j4duROyFOP9IoKYuv9A-7CoxNBxhQtuCzj3HCDK4jCIJLB2pAyRs6pgJUiXqMdK9gHQDNSwj_JFo4xMS3uqcrQVhE19l8xLsUDcniykej2ZLemFb4kNHXbMQY4FxZWGgB2mO3s9A=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5m2k3sxhnAGv0XLj5Tp4XSEM3Rr6mtGsi_Hy65E0Ft3v1YePEJ1vDfgKxB65vd7VpTjNGjoa8vxZEC9OJ97uek0dwC8BTz6waydJmfpzuA9Up_CFDr1ltGg46_Q9kA8luPS6qv=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4Nr7HKUvdHWvAeISycN9SLSwECHn77kPRSlEp47V7iHo9EImVhUveDZzFt9P4X0F-Qq5ErYYA5vYEo0y4YVS5ZR24Ow-CfN2qLvlAATpXritzhMwi12g2dT_79xVDgb4mmB9zKwqrmm94n=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4KSTCRhaUrwoigkoYbLyobos3UB07fIYurbzEqtXY7_f1rbA5Fe7pJFsEhBzFIrbeSMxUUW43EDCVD5f7d2qtLgobAnLFgEaCsvp5igSsVR7Gq7fmcN-tDcJ0MSWU9zSIny5lCR2tk1AjB=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb41BBI6se4T73JPYvxanhwhWIjYxdAaBG1QhTpUpM57a3bz1VC66LVPU5E9W2rMuI7oZbal81Af5dacVB7VEPkW7_pNuXZJ5D7eAKPq0tWb27oQaDbmI5RQOUmwYdYfsi8Iw7BpFYOykOcE=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5o9gF9alAaw3hagv_Uk8S4NWpTPSulwbiiO1zu8Fx_6hDX66pHd0zAFxVArerOJ2PC8zCbejgVGrXJhiv9FO-kEqUrGPdgp8YC6lOtgPvOwUhlYWyfEt_VbpbPF3gaWDjqg4o=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6r374CjY_E-tMPzeIhMj7503KlNL7lDVwm6X95qbWqxnVICszEEUXZjodNhXMONItx8MvxT1BuhQc9bNa9Z0rPlT0KRd2dTie-utrctDqAuOdK4SyZg7jd7o75ur7NDF1M2kI6IMAgois=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5LzIxcbSYoKzfZ9dSSS-m5fDwjAUGRIwo4XbrJX_x_GDnCclREgP6plgzEQYCf-nIW6G_7GVq9ffsirb5ycmdWVEzfTu1uJ-SertpJNQjCnMKjbRCTyjS_Vp88PngCO4XgJJD0lDCRwSsI=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb73e34WbhR7Iqp4KifV5gJDJIT_A9vxySr6-_NC1NbWhRNf6ZcLapEpE85PqF_02IqLP8iglPWKnW09D_JlyhjEcuma2G_VHVXKdDkyTl2VgHVqD1_kw43-WhEu9mUCEvvXnKVCbSul_go=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4jNbOASRfiFPdEmMDVo_x3NecdW6pqvTvy21JENuGYBta2LJT2wztsUqYbIWZsqdcaaRJzhh7RDqGwT6S8BrvVXXjZgWdloqHOLQdA-cTWGup7460N3xEzPtbVFEHloEweYs15JoGz5f7v=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5RJos7V1a6t7eU-51VAA5Sg9PUU-uAA6cjv0lrdIkbDSCr4OHFxscocmQQGtqrSGI8iVX8nIIVoPkDU83Zk-dP8vTx_lJN7TRXdW4ajxwmvARBmMCEkdFf4zfaCeKavrrXfPmZE-yTTsU=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5J8WzFF6TL3wtMCYeHNPN5F_aNyFaBP84vLDaS1HDuUVP4kO8P-eFf68VLAJYVX48suHMMKZ6QOCHG1bBJL_J3AiOLCXjBnOxF8DQodFipuHE1YzvPLSedjGS-H4d63zIOudtnuVUmnqgF=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6Q7mYGE0IvNFdYnHH3l4SCevPNpjzbTqoO586L90DgxCA2uGe50SvGHqvpp47WNkSeMeenDy2Nrl0dHxvmuugFRhDKsEEOUw5o9vm3UqvsAKBNZP0Wm5WdRJJ3VmWc67v45gSL8cH9ifgl=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6wjnuRiJJmCJjaS8qrIXepHQhfaCkuemC5KkdWVNxyQzUX5h_wRDv-wTSBFhJ7sOewqa4WwyX5snCMhc8MEIIHzXuTgeddtabWX3SYXtTG-jUoEkjlS6momfoyekEGLRD7rrM5Lt9ZM8_c=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5kBkgyJHtzJPGbpD4BPEFvy1o2fV_agj6K6TzmhxaYH65FmTULQWwazElULJ4iYvXgQpry3LtKS9XMsqPN4oqjmcQpgVsYFKnoHJKC5ifp2-zo3f-rqcOcFGyDTZs432mQq51SMw2KFQc=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4IJ1Wrp-G4KTEUHfO0x3yXeFvO7L9FCgWMs6vLR2LraX8opgldEuigWsukh9ZEclPeMiruwp0X9oFFCVAAhGWYLymBvaBhTY-1WNFIgs72gjphB9TJzSspzcXFGdrzmjLbfGOFPDDvy-Vk=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4lHuVw1KNaomk3rXanTBqVIxnY-a8tobv0jlbI42gWWAbOz7NFsd_wKJDTMrf4HwYK2oZUX9YWDGENJMTCS6feqsWl88fWvh1gVtg1q5qLOjZk-ke2vEKPsqHSqfCH2K7QcAEAqYWeBTKh=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4BFUixwj0txM8TZSaFpaZyHYkCQH4UKQXeDCZhnb_fdB3V_KI8Fjk3GHxzJ46Ei7xN1ya9eq3lYdlYucNkC-NlHjq0RpdzRurQzf9tlwy69cFsWnnbvbaPlvQEzWCuir5VBZ1x4Kuqoe0=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5M_sxjmFn2BnXVIq1kmIiz0KOLXcc1YK5lnaNpEPHwtk7p-eJOXKxEIG2b-ddzNL2-sEk_3J-eFeAL_h4rYxBH0y2ORZwJY2VN-eJR77hYAgMNCdaGMbdOknebS5MCw80SlKqxN0i6CKCR=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5kpOQT7uHN-dlOrB3lbg3Pq-55pNdtHJlYquQmkaCq4Rh8uVxvP_P-uFNkzFrCp2DAjeOBIA-o2NrFr_drf111ceyfddUlzKueJW5-UlzoPdvuGqZtFHNyN-x-Z3VoLmRUyOzILTzPrk5-=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8ebMv3W1bG52m5cNa9tStPcz92TXZtp1PjUwr6SDQpdUL-VIotytHTAs3uRUB-X6jf6IRgQDbkdYoFHmzXMJx1wQ2lbdPnW9XYDnPH96Xn6HiP9BcSBOBs53qUqN_HcucQC_UOoeZw=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5ls093RCM0gMCqHtC_4f4zSbnzbA5PtvuAmNJkdtIbWIgcds2gKnWlEW6sfECWbv7tXM7gDfghnoq6ejrMjnUQkH3SIDtUXxwTQ_dx4IG2YeYsjDMO0MIPPIxbS8iHrhGhv14x=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb56nV7yA5zqmZbNmcxrpVG7ikHqItdkij9JyWvOv-tXxpqzR58KxLxj7yN-OuwhMO_0Xp_WUH_-NUyAAef7nF2yJ_HgkvtHBvl5pBlGjnWkDrPnxgdzV_0rctQ0JUplqaRCar-NDyORKva0=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7sQg_sx_fk6YFEZTN4MIu-_1AeVQA3SamtsMK9pIh-FBO9510IhK37vDEkkW_DRi337Uusw0lxyNRMLhw-a8gvdmL3jCxDLxbW6vjb6Yi7Ud47O8DxZig7T0AWnX2LENR0g9NWmDmBPXji=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5nL_r1u138dbSEUglSDVtLSL6-rUfzScXMFsm7uXB1Gz13bP2hZuy5tQhAFuXlKPZZHpdCNrSocpqlwv5Z-oc4jJwPOLd5F0lwrcK0jkTnxDxfNgJeX-y2CGZRJKzZSdytLrlYQBqlSO0D=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WIcO6Rsh46woX_gm53N1GrbtIPJ-HR4nYKO6fyaKKfZjtOx6Nf_W7sXTyvE6NSn9x-1jRuLrBEgFtqlZXebS4ZBthAkN_irkUNf39UQa6PNqqikZqXsgPOdwYWLLfqSEHOwGs_a4a09XG=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6wsd-woUd2IjIJB4XX58wuDWmdOxxAhRDFKvWPY-uNUFY5khkVR7xhk6rqLcQ2W9RFIv2d64BG2Acf7Z_MopDBcZK4FiLG0wEDZvxh9HCIqux_xYhFTXuCXSfUewcwmLffBRMCSQBjNpjG=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6u_9_bEI0UvcKAbCaV4b01g5psj9wFrCl0PuXXhMRj6n5Zsa1Ctni0jfr1kTMx_K27SvtL-2dSIOmSMfTWRFM_pgYxkBnFsuDzH9vPRPiER1j1aUTMklEGOmbI1QbLs7IaXb3U2wNYPd78=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6byRfbjv0A3d_R364fMpnBcHx9Kx1l7Mt-Zwca-7NDuXQOrumnMlwTVGyaEAF9J2XMGlJA-3ubYDzDPOv35TyoDTV8MZ_lPR_MkX3WeUddn4f1FW6vBZzvIiWLr2cTmekMr4F0FVxJm2mu=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4jRzWJGP-HmGvi96UJFBzV9Ip3hJ1qw1_ehjGrN6klMfW6EMva-kBwAwE95gD82IIkB390u4g7Rd1iZX9gqMlsXszPjVBCtPVh4x52Hhl2pS3pSGqEpIeQT4Q-Nm3sKl9wEEuiHTgHVNNs=s1600",
+        "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7UOh6TAfg2oltYBbGKGYbaV0qLK3zmc6xhbVytdwBYuuADK49__xHEAE69Wkbe1imSRSMlCl1XaOHbDGf47URDtr4Q9y5qCVZKmjG8mTQFoi9uYa3je847gvTXQAaWjho-d7EKK93qfHMi=s1600"
       ];
 
-      document.getElementById("heroImg").src = dynamicMapsPhotos.length ? dynamicMapsPhotos[0].src : PHOTO.tavanHero.src;
+      const spaceList = ALL_PHOTOS.slice(0, 22);
+      const momentsList = ALL_PHOTOS.slice(22);
 
-      const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lbImg"), lbCap = document.getElementById("lbCap");
-      function openLb(p) { lbImg.src = p.src; lbCap.textContent = p.cap || p.label || ""; lb.classList.add("open"); document.body.classList.add("no-scroll"); }
-      function closeAll() { lb.classList.remove("open"); studioModal.classList.remove("open"); document.body.classList.remove("no-scroll"); }
-      document.getElementById("lbClose").addEventListener("click", closeAll);
-      lb.addEventListener("click", function (e) { if (e.target === lb) closeAll(); });
-      document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
-
-      const roomList = document.getElementById("roomList");
-      function renderRooms(cat) {
-        roomList.innerHTML = "";
-        ROOM_CARDS.filter(function (r) { return cat === "all" || r.cats.indexOf(cat) !== -1; }).forEach(function (r, idx) {
-          const art = document.createElement("article");
-          art.className = "room-card" + (idx % 2 ? " reverse" : "");
-          const media = document.createElement("div"); media.className = "room-media";
-          const stage = document.createElement("div"); stage.className = "slider-stage tone-frame";
-          const mainImg = document.createElement("img"); mainImg.src = r.photos[0].src; mainImg.alt = r.name; mainImg.className = "grade-img"; mainImg.setAttribute("referrerpolicy", "no-referrer");
-          stage.appendChild(mainImg); stage.addEventListener("click", function () { openLb(r.photos[cur]); });
-          let cur = 0;
-          const strip = document.createElement("div"); strip.className = "thumb-strip";
-          r.photos.forEach(function (p, i) {
-            const b = document.createElement("button"); b.type = "button"; b.className = "thumb-btn" + (i === 0 ? " active" : "");
-            const im = document.createElement("img"); im.src = p.src; im.alt = p.label; im.className = "grade-img"; im.setAttribute("referrerpolicy", "no-referrer");
-            b.appendChild(im); b.addEventListener("click", function () { cur = i; mainImg.src = p.src; Array.from(strip.children).forEach(function (c, j) { c.classList.toggle("active", j === i); }); });
-            strip.appendChild(b);
-          });
-          media.appendChild(stage); media.appendChild(strip);
-          const body = document.createElement("div");
-          body.innerHTML = '<span class="eyebrow" style="margin-bottom:8px;">' + r.code + '</span><h3 class="serif" style="margin:6px 0;font-size:1.55rem;">' + r.name + '</h3><p style="margin:0;color:var(--ink-soft);font-size:0.92rem;">' + r.desc + '</p><div class="spec-grid"><div class="spec-box"><small>Diện tích</small><strong>' + r.area + '</strong></div><div class="spec-box"><small>Giường</small><strong>' + r.bed + '</strong></div><div class="spec-box"><small>Sức chứa</small><strong>' + r.max + ' khách</strong></div><div class="spec-box"><small>Nhà tắm</small><strong>' + r.bath + '</strong></div></div><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap;"><strong style="color:var(--brass);">' + r.price + '</strong></div>';
-          const ask = document.createElement("button"); ask.type = "button"; ask.className = "btn btn-primary"; ask.textContent = "Hỏi phòng này →";
-          ask.addEventListener("click", function () { document.getElementById("fRoom").value = r.id; updateInquiry(); document.getElementById("inquiry").scrollIntoView({ behavior: "smooth" }); });
-          body.lastChild.appendChild(ask);
-          art.appendChild(media); art.appendChild(body); roomList.appendChild(art);
-        });
+      function bindFallback(imgEl) {
+        imgEl.onerror = function () { if (!imgEl.dataset.fb) { imgEl.dataset.fb = "1"; imgEl.src = FALLBACK_IMG; } };
       }
-      document.querySelectorAll("[data-filter]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          document.querySelectorAll("[data-filter]").forEach(function (b) { b.classList.toggle("active", b === btn); });
-          renderRooms(btn.getAttribute("data-filter"));
-        });
+
+      const heroImg = document.getElementById("heroImg");
+      heroImg.src = ALL_PHOTOS[0];
+      bindFallback(heroImg);
+
+      let curSlide = 0;
+      const sliderImg = document.getElementById("sliderImg");
+      const sliderBackdrop = document.getElementById("sliderBackdrop");
+      const thumbRail = document.getElementById("thumbRail");
+      const momentsGrid = document.getElementById("momentsGrid");
+
+      function updateSlider(idx) {
+        curSlide = (idx + spaceList.length) % spaceList.length;
+        const src = spaceList[curSlide];
+        sliderImg.dataset.fb = "";
+        sliderImg.src = src;
+        sliderBackdrop.style.backgroundImage = 'url("' + src + '")';
+        bindFallback(sliderImg);
+        Array.from(thumbRail.children).forEach(function (b, i) { b.classList.toggle("active", i === curSlide); });
+        if (thumbRail.children[curSlide]) thumbRail.children[curSlide].scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+
+      spaceList.forEach(function (src, i) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "thumb-btn" + (i === 0 ? " active" : "");
+        const im = document.createElement("img");
+        im.src = src; im.setAttribute("referrerpolicy", "no-referrer"); im.setAttribute("loading", "lazy");
+        bindFallback(im);
+        b.appendChild(im);
+        b.addEventListener("click", function () { updateSlider(i); });
+        thumbRail.appendChild(b);
+      });
+      updateSlider(0);
+
+      momentsList.forEach(function (src, i) {
+        const fig = document.createElement("figure");
+        fig.className = "moments-item";
+        const im = document.createElement("img");
+        im.src = src; im.alt = "The Zen House Sapa"; im.className = "grade-img";
+        im.setAttribute("referrerpolicy", "no-referrer"); im.setAttribute("loading", "lazy");
+        bindFallback(im);
+        im.addEventListener("click", function () { openLb(momentsList, i); });
+        fig.appendChild(im);
+        momentsGrid.appendChild(fig);
       });
 
-      const bentoGrid = document.getElementById("bentoGrid");
-      function renderGallery() {
-        const items = dynamicMapsPhotos.concat(Object.keys(PHOTO).map(function (k) { return PHOTO[k]; }));
-        document.getElementById("galleryEyebrow").textContent = "Thư viện ảnh đồng chất · " + items.length + " ảnh" + (dynamicMapsPhotos.length ? " (" + dynamicMapsPhotos.length + " Maps)" : "");
-        bentoGrid.innerHTML = "";
-        items.forEach(function (p, i) {
-          const fig = document.createElement("figure");
-          fig.className = "bento-item tone-frame" + (i === 0 ? " hero-span" : (i === 5 || i === 11 ? " wide" : ""));
-          const im = document.createElement("img"); im.src = p.src; im.alt = p.cap; im.className = "grade-img"; im.setAttribute("referrerpolicy", "no-referrer"); im.setAttribute("loading", "lazy");
-          const cap = document.createElement("figcaption"); cap.innerHTML = "<small>" + (p.group === "maps" ? "Ảnh Google Maps" : (p.group === "video" ? "Video review" : "Tả Van & Sa Pa")) + "</small>" + p.label;
-          fig.appendChild(im); fig.appendChild(cap); fig.addEventListener("click", function () { openLb(p); }); bentoGrid.appendChild(fig);
-        });
-      }
+      document.getElementById("slidePrev").addEventListener("click", function () { updateSlider(curSlide - 1); });
+      document.getElementById("slideNext").addEventListener("click", function () { updateSlider(curSlide + 1); });
+      sliderImg.addEventListener("click", function () { openLb(spaceList, curSlide); });
 
-      const fRoom = document.getElementById("fRoom");
-      ROOM_CARDS.forEach(function (r) { const o = document.createElement("option"); o.value = r.id; o.textContent = r.name; fRoom.appendChild(o); });
-      fRoom.value = "king-mountain";
-      const t = new Date(), d1 = new Date(t.getFullYear(), t.getMonth(), t.getDate() + 1), d2 = new Date(t.getFullYear(), t.getMonth(), t.getDate() + 3);
-      function fmt(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
-      function parseD(s) { if (!s) return null; const p = s.split("-").map(Number); return new Date(p[0], p[1] - 1, p[2]); }
-      document.getElementById("fIn").value = fmt(d1); document.getElementById("fOut").value = fmt(d2);
-
-      function updateInquiry() {
-        const r = ROOM_CARDS.find(function (x) { return x.id === fRoom.value; }) || ROOM_CARDS[0];
-        document.getElementById("previewImg").src = r.photos[0].src;
-        document.getElementById("previewName").textContent = r.name;
-        document.getElementById("previewPrice").textContent = r.price;
-        const di = parseD(document.getElementById("fIn").value), dOut = parseD(document.getElementById("fOut").value);
-        const nights = (di && dOut && dOut > di) ? Math.round((dOut - di) / 86400000) : 0;
-        const g = parseInt(document.getElementById("fGuests").value, 10) || 2;
-        const rms = g >= 6 ? 2 : 1;
-        document.getElementById("estDetail").textContent = nights > 0 ? (nights + " đêm · " + rms + " phòng (chưa gồm ăn uống / tour)") : "Chọn ngày trả sau ngày nhận";
-        document.getElementById("estRange").textContent = nights > 0 ? ((334828 * nights * rms).toLocaleString("vi-VN") + " đ – " + (897750 * nights * rms).toLocaleString("vi-VN") + " đ") : "—";
-        document.getElementById("msgOutput").value = [
-          "Chào The Zen House Sapa (Summer & Blue),",
-          "Mình muốn hỏi phòng: " + r.name + " (đã lưu ý WC chung)",
-          "- Khách: " + (document.getElementById("fName").value || "(Chưa điền)") + " · SĐT: " + (document.getElementById("fPhone").value || "(Chưa điền)"),
-          "- Nhận / Trả: " + document.getElementById("fIn").value + " → " + document.getElementById("fOut").value + " (" + nights + " đêm, " + g + " khách)",
-          "- Ghi chú: " + (document.getElementById("fNote").value || "Nhờ gửi giá chốt & ảnh phòng thực tế.")
-        ].join("\n");
+      const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lbImg");
+      let lbList = [], lbIdx = 0;
+      function openLb(list, idx) {
+        lbList = list;
+        lbIdx = (idx + lbList.length) % lbList.length;
+        lbImg.dataset.fb = "";
+        lbImg.src = lbList[lbIdx];
+        bindFallback(lbImg);
+        lb.classList.add("open");
+        document.body.classList.add("no-scroll");
       }
-      ["fName", "fPhone", "fIn", "fOut", "fGuests", "fRoom", "fNote"].forEach(function (id) { document.getElementById(id).addEventListener("input", updateInquiry); document.getElementById(id).addEventListener("change", updateInquiry); });
-      document.getElementById("previewCard").addEventListener("click", function () { const r = ROOM_CARDS.find(function (x) { return x.id === fRoom.value; }) || ROOM_CARDS[0]; openLb(r.photos[0]); });
-      document.getElementById("copyMsgBtn").addEventListener("click", function () {
-        const ta = document.getElementById("msgOutput"); ta.select(); document.execCommand("copy");
-        document.getElementById("copyFeedback").textContent = "Đã sao chép tin nhắn! Bấm Mở Zalo để dán gửi ngay.";
+      function closeLb() { lb.classList.remove("open"); document.body.classList.remove("no-scroll"); }
+      document.getElementById("lbClose").addEventListener("click", closeLb);
+      document.getElementById("lbPrev").addEventListener("click", function () { openLb(lbList, lbIdx - 1); });
+      document.getElementById("lbNext").addEventListener("click", function () { openLb(lbList, lbIdx + 1); });
+      lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener("keydown", function (e) {
+        if (lb.classList.contains("open")) {
+          if (e.key === "Escape") closeLb();
+          if (e.key === "ArrowLeft") openLb(lbList, lbIdx - 1);
+          if (e.key === "ArrowRight") openLb(lbList, lbIdx + 1);
+        } else {
+          if (e.key === "ArrowLeft") updateSlider(curSlide - 1);
+          if (e.key === "ArrowRight") updateSlider(curSlide + 1);
+        }
       });
 
-      const studioModal = document.getElementById("studioModal"), studioDropZone = document.getElementById("studioDropZone"), studioFileInput = document.getElementById("studioFileInput");
-      document.getElementById("openStudioBtn").addEventListener("click", function () { studioModal.classList.add("open"); document.body.classList.add("no-scroll"); });
-      document.getElementById("openStudioInline").addEventListener("click", function () { studioModal.classList.add("open"); document.body.classList.add("no-scroll"); });
-      document.getElementById("studioClose").addEventListener("click", closeAll);
-      studioDropZone.addEventListener("click", function () { studioFileInput.click(); });
-      studioFileInput.addEventListener("change", function (e) {
-        if (!document.getElementById("noFaceConfirm").checked) { document.getElementById("studioStatus").textContent = "Hãy tick xác nhận không có mặt khách trước khi thêm ảnh."; return; }
-        const files = Array.from(e.target.files || []).filter(function (f) { return f.type && f.type.indexOf("image/") === 0; });
-        files.forEach(function (f) { dynamicMapsPhotos.unshift({ src: URL.createObjectURL(f), cap: "Ảnh phong cảnh Google Maps: " + f.name, label: f.name.replace(/\.[^.]+$/, ""), group: "maps" }); });
-        if (files.length) { document.getElementById("heroImg").src = dynamicMapsPhotos[0].src; renderGallery(); document.getElementById("studioStatus").textContent = "Đã ghép " + files.length + " ảnh phong cảnh (đã phủ màu phim đồng chất)!"; }
+      document.getElementById("fbPendingBtn").addEventListener("click", function () {
+        alert("Link Facebook sẽ được gắn sau khi bạn cung cấp địa chỉ fanpage chính thức.");
+      });
+
+      // ĐỔI BẢNG MÀU (4 tông: Kem ấm -> Trắng đen -> Sương xanh -> Gỗ nâu)
+      const THEMES = [
+        { id: "warm", label: "Màu: Kem ấm" },
+        { id: "bw",   label: "Màu: Trắng đen" },
+        { id: "mist", label: "Màu: Sương xanh" },
+        { id: "wood", label: "Màu: Gỗ nâu" }
+      ];
+      let themeIdx = 0;
+      const savedTheme = localStorage.getItem("zenhouse_theme_v14");
+      if (savedTheme) {
+        const found = THEMES.findIndex(function (t) { return t.id === savedTheme; });
+        if (found >= 0) themeIdx = found;
+      }
+      const themeLabel = document.getElementById("themeLabel");
+      function applyTheme() {
+        const t = THEMES[themeIdx];
+        document.body.setAttribute("data-theme", t.id);
+        themeLabel.textContent = t.label;
+        localStorage.setItem("zenhouse_theme_v14", t.id);
+      }
+      applyTheme();
+      document.getElementById("themeToggle").addEventListener("click", function () {
+        themeIdx = (themeIdx + 1) % THEMES.length;
+        applyTheme();
       });
 
       const gradeBtn = document.getElementById("gradeToggle");
       gradeBtn.addEventListener("click", function () {
         const on = document.body.classList.toggle("grade-film");
-        gradeBtn.textContent = on ? "✦ Phim: ĐỒNG CHẤT" : "✦ Phim: MÀU GỐC";
+        gradeBtn.textContent = on ? "✦ Phim: DỊU ẤM" : "✦ Phim: MÀU GỐC";
       });
       window.addEventListener("scroll", function () { document.getElementById("navbar").classList.toggle("scrolled", window.scrollY > 40); }, { passive: true });
-
-      renderRooms("all"); renderGallery(); updateInquiry();
     })();
   </script>
 </body>
